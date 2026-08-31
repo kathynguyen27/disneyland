@@ -1,3 +1,6 @@
+#Kathy Nguyen
+#Period: PM
+#Disneyland Trip Budget Calculator
 #welcoming page for user
 print("------------------------------------------")
 print("Welcome to the Disneyland Trip Budgeting Calculator")
